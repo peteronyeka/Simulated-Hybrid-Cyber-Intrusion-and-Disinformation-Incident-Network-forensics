@@ -180,4 +180,4 @@ For **education and authorised defensive use only**. Run `--apply` only on syste
 ## Author
 
 **Peter Nnenyelike**, MSc Cybersecurity, University of Hertfordshire
-Portfolio: [peterstech.net](https://peterstech.net) · GitHub: [@PeterOnyeka-Cyber](https://github.com/PeterOnyeka-Cyber)
+Portfolio: [peterstech.net](https://peterstech.net) · GitHub: [@PeterOnyeka](https://github.com/PeterOnyeka)
